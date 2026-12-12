@@ -5,8 +5,8 @@ description: "Utah's community for machine learning and AI practitioners — fro
 slug: "machine-learning-utah"
 status: "graduated"
 weight: 50
-meetup_host: "meetup.com/machine-learning-utah"
-meetup_url: "https://www.meetup.com/machine-learning-utah/"
+meetup_host: "luma.com/MLAI-utah"
+meetup_url: "https://luma.com/MLAI-utah"
 organizers: []
 draft: false
 ---

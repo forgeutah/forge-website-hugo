@@ -5,8 +5,8 @@ description: "Utah's community for data engineers — pipelines, warehouses, str
 slug: "utah-data-engineering-meetup"
 status: "graduated"
 weight: 30
-meetup_host: "meetup.com/utah-data-engineering-meetup"
-meetup_url: "https://www.meetup.com/utah-data-engineering-meetup/"
+meetup_host: "luma.com/UDEM"
+meetup_url: "https://luma.com/UDEM"
 organizers: []
 draft: false
 ---
